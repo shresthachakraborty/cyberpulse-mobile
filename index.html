@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07111f">
+  <title>CYBERPULSE 2.0</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+  <div class="app">
+
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-icon">✦</div>
+        <div>
+          <h1>CYBERPULSE</h1>
+          <p>MOBILE SECURITY CENTER</p>
+        </div>
+      </div>
+      <div class="status-pill">
+        <span class="status-dot"></span>
+        SYSTEM ONLINE
+      </div>
+    </header>
+
+    <main>
+      <section class="welcome">
+        <p class="eyebrow">YOUR DIGITAL SPACE</p>
+        <h2>Stay protected.<br><span>Stay in control.</span></h2>
+        <p class="subtext">Your personal security dashboard.</p>
+      </section>
+
+      <section class="device-card">
+        <div class="device-heading">
+          <span>DEVICE OVERVIEW</span>
+          <span class="live-label">● LIVE DEMO</span>
+        </div>
+        <div class="device-info">
+          <div class="shield">⬡</div>
+          <div>
+            <h3>Device Status</h3>
+            <p>Security monitoring demo active</p>
+          </div>
+        </div>
+        <div class="device-stats">
+          <div><strong>READY</strong><small>SCAN STATUS</small></div>
+          <div><strong>ANDROID</strong><small>PLATFORM</small></div>
+          <div><strong>ACTIVE</strong><small>DASHBOARD</small></div>
+        </div>
+      </section>
+
+      <section class="scan-card">
+        <div>
+          <p class="eyebrow">SMART PROTECTION</p>
+          <h3>Security Scan</h3>
+          <p>Run a demo security check.</p>
+        </div>
+        <div class="scan-circle">⌁</div>
+        <button id="scanButton">START SMART SCAN <span>→</span></button>
+        <p id="scanStatus" class="scan-status">Ready when you are.</p>
+      </section>
+
+      <section class="section-heading">
+        <div>
+          <p class="eyebrow">CONTROL CENTER</p>
+          <h3>Security tools</h3>
+        </div>
+      </section>
+
+      <section class="tools-grid">
+        <button class="tool-card" data-page="privacy">
+          <span class="tool-icon">◈</span>
+          <strong>Privacy Center</strong>
+          <small>Privacy checklist</small>
+          <span class="tool-arrow">↗</span>
+        </button>
+
+        <button class="tool-card" data-page="apps">
+          <span class="tool-icon">▣</span>
+          <strong>App Security</strong>
+          <small>Permission awareness</small>
+          <span class="tool-arrow">↗</span>
+        </button>
+
+        <button class="tool-card" data-page="network">
+          <span class="tool-icon">⌁</span>
+          <strong>Network Guard</strong>
+          <small>Connection overview</small>
+          <span class="tool-arrow">↗</span>
+        </button>
+
+        <button class="tool-card" data-page="activity">
+          <span class="tool-icon">◷</span>
+          <strong>Activity Log</strong>
+          <small>Scan history</small>
+          <span class="tool-arrow">↗</span>
+        </button>
+      </section>
+
+      <section id="detailsPanel" class="details-panel">
+        <p class="eyebrow">SECURITY INFORMATION</p>
+        <h3>Welcome to Cyberpulse</h3>
+        <p>Select a security tool above to explore its demo features.</p>
+      </section>
+
+      <p class="disclaimer">
+        CYBERPULSE is an educational security dashboard.
+        It does not perform real antivirus scans or inspect
+        Android system files and installed apps.
+      </p>
+    </main>
+
+    <nav class="bottom-nav">
+      <button class="nav-item active" data-page="home">⌂<small>Home</small></button>
+      <button class="nav-item" data-page="privacy">◈<small>Privacy</small></button>
+      <button class="nav-item" data-page="network">⌁<small>Network</small></button>
+      <button class="nav-item" data-page="activity">◷<small>Activity</small></button>
+    </nav>
+
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
