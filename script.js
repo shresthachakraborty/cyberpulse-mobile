@@ -133,3 +133,10 @@ scanButton.addEventListener("click", () => {
 });
 
 showPage("home");
+
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js")
+      .catch(error => console.log("Service worker registration failed:", error));
+  });
+}
