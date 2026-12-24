@@ -1,0 +1,391 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --bg: #07111f;
+  --panel: #101e30;
+  --panel2: #14263a;
+  --green: #45f0a5;
+  --cyan: #43d9f5;
+  --muted: #8b9caf;
+  --white: #f2f7fc;
+  --border: rgba(255,255,255,0.08);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background:
+    radial-gradient(circle at 10% 0%, #102b3a 0, transparent 35%),
+    var(--bg);
+  color: var(--white);
+  font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+.app {
+  width: 100%;
+  max-width: 520px;
+  min-height: 100vh;
+  margin: auto;
+  padding: 22px 19px 105px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand-icon {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: linear-gradient(135deg, #45f0a5, #43d9f5);
+  color: #07111f;
+  font-size: 25px;
+  font-weight: 800;
+  box-shadow: 0 0 25px #45f0a533;
+}
+
+.brand h1 {
+  font-size: 16px;
+  letter-spacing: 2px;
+}
+
+.brand p {
+  color: var(--muted);
+  font-size: 8px;
+  letter-spacing: 1.5px;
+  margin-top: 4px;
+}
+
+.status-pill {
+  font-size: 9px;
+  border: 1px solid #45f0a544;
+  color: var(--green);
+  border-radius: 30px;
+  padding: 8px 10px;
+  white-space: nowrap;
+}
+
+.status-dot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  background: var(--green);
+  border-radius: 50%;
+  margin-right: 4px;
+  box-shadow: 0 0 9px var(--green);
+}
+
+.welcome {
+  margin: 43px 0 25px;
+}
+
+.eyebrow {
+  color: var(--green);
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.welcome h2 {
+  font-size: clamp(30px, 8vw, 39px);
+  line-height: 1.15;
+  margin-top: 12px;
+  letter-spacing: -1.5px;
+}
+
+.welcome h2 span {
+  color: var(--green);
+}
+
+.subtext {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 12px;
+}
+
+.device-card,
+.scan-card,
+.details-panel {
+  background: linear-gradient(145deg, #14263a, #0d1a2b);
+  border: 1px solid var(--border);
+  border-radius: 21px;
+  padding: 20px;
+  margin-bottom: 18px;
+  box-shadow: 0 12px 35px #00000022;
+}
+
+.device-heading {
+  display: flex;
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.live-label {
+  color: var(--green);
+}
+
+.device-info {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 24px 0;
+}
+
+.shield {
+  width: 51px;
+  height: 51px;
+  display: grid;
+  place-items: center;
+  border-radius: 16px;
+  color: var(--green);
+  background: #45f0a51a;
+  font-size: 31px;
+}
+
+.device-info h3 {
+  font-size: 16px;
+}
+
+.device-info p {
+  color: var(--muted);
+  font-size: 11px;
+  margin-top: 6px;
+}
+
+.device-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid var(--border);
+  padding-top: 17px;
+}
+
+.device-stats div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.device-stats strong {
+  font-size: 11px;
+  color: var(--green);
+}
+
+.device-stats small {
+  color: var(--muted);
+  font-size: 8px;
+  letter-spacing: 1px;
+}
+
+.scan-card {
+  position: relative;
+  overflow: hidden;
+  border-color: #45f0a533;
+}
+
+.scan-card h3 {
+  font-size: 22px;
+  margin-top: 9px;
+}
+
+.scan-card p:not(.eyebrow) {
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 7px;
+}
+
+.scan-circle {
+  position: absolute;
+  right: 25px;
+  top: 20px;
+  width: 65px;
+  height: 65px;
+  border: 1px solid #45f0a555;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 34px;
+  color: var(--green);
+  box-shadow: 0 0 25px #45f0a522;
+}
+
+#scanButton {
+  width: 100%;
+  margin-top: 22px;
+  border: none;
+  border-radius: 12px;
+  padding: 15px;
+  background: linear-gradient(100deg, var(--green), var(--cyan));
+  color: #07111f;
+  font-weight: 800;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+#scanButton span {
+  float: right;
+  font-size: 17px;
+  margin-top: -3px;
+}
+
+#scanButton:active {
+  transform: scale(0.98);
+}
+
+.scan-status {
+  text-align: center;
+  font-size: 10px !important;
+  margin-top: 12px !important;
+}
+
+.section-heading {
+  margin: 28px 0 15px;
+}
+
+.section-heading h3 {
+  font-size: 20px;
+  margin-top: 7px;
+}
+
+.tools-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.tool-card {
+  position: relative;
+  text-align: left;
+  min-height: 130px;
+  padding: 16px;
+  border-radius: 17px;
+  border: 1px solid var(--border);
+  background: var(--panel);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 9px;
+  transition: 0.25s;
+}
+
+.tool-card:active {
+  transform: scale(0.97);
+  border-color: var(--green);
+}
+
+.tool-icon {
+  font-size: 23px;
+  color: var(--green);
+}
+
+.tool-card strong {
+  font-size: 12px;
+}
+
+.tool-card small {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.tool-arrow {
+  position: absolute;
+  right: 15px;
+  top: 15px;
+  color: var(--cyan);
+}
+
+.details-panel {
+  margin-top: 22px;
+}
+
+.details-panel h3 {
+  margin-top: 10px;
+  font-size: 17px;
+}
+
+.details-panel p:last-child {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+  margin-top: 10px;
+}
+
+.disclaimer {
+  color: #718397;
+  font-size: 10px;
+  line-height: 1.7;
+  text-align: center;
+  margin: 24px 8px;
+}
+
+.bottom-nav {
+  position: fixed;
+  z-index: 10;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 520px;
+  display: flex;
+  justify-content: space-around;
+  padding: 13px 8px 19px;
+  background: #0b1727ee;
+  backdrop-filter: blur(18px);
+  border-top: 1px solid var(--border);
+}
+
+.nav-item {
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  font-size: 20px;
+  min-width: 55px;
+}
+
+.nav-item small {
+  font-size: 9px;
+}
+
+.nav-item.active {
+  color: var(--green);
+}
+
+@media (max-width: 360px) {
+  .app {
+    padding-left: 13px;
+    padding-right: 13px;
+  }
+
+  .status-pill {
+    font-size: 8px;
+  }
+}
