@@ -1,0 +1,11 @@
+
+{
+  "name": "CYBERPULSE 2.0 - Mobile Security",
+  "short_name": "CYBERPULSE",
+  "description": "A mobile cybersecurity awareness dashboard.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#07111f",
+  "theme_color": "#07111f"
+}
